@@ -7,7 +7,7 @@
 
 **A Validated Five-Layer Bidirectional Architecture for Zero-Downtime Enterprise MIS Modernization**
 
-*Krishan Kumar — Enterprise Architect | Distributed Systems Specialist*
+*Krishan Kumar — Independent Researcher | Distributed Systems Specialist*
 *ORCID: [0009-0009-7302-7566](https://orcid.org/0009-0009-7302-7566)*
 
 ---
